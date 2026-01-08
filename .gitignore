@@ -1,10 +1,28 @@
 
 *.pth
+*.pt
+*.ckpt
 
 **/__pycache__/
 *.py[cod]
 
-*.log
-.DS_Store
-.idea/
 
+log/
+logs/
+resulttest3/
+resulttestA/
+weights/
+
+
+**/log/
+**/logs/
+**/resulttest3/
+**/resulttestA/
+**/weights/
+
+
+events.out.tfevents.*
+**/events.out.tfevents.*
+
+
+.vscode/
